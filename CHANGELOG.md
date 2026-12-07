@@ -4,6 +4,30 @@ All notable changes to this benchmark are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.0] - 2026-12-07
+
+This release is additive. Prompts, reference and scoring are unchanged from
+v2.1.1, so **v2.1.1 scores stay comparable**. Everything new is reported
+alongside the existing numbers. See [docs/NORI_v2.2.md](docs/NORI_v2.2.md).
+
+### Added
+- **Contemporary reference corpus:** regjeringen.no articles from 2025-01 to 2026-12, under NLOD 2.0.
+  - Bokmål: 1,430 documents, 760k words. Nynorsk: 308 documents, 144k words.
+  - `scripts/02_crawl_regjeringen.py` crawls it (public sitemaps, 1 page/s, `--urls` for an exact refetch), and `scripts/01_build_contemporary.py` cleans it (contact lines, short notices, mixed standard, duplicates).
+  - `data/contemporary/` holds the URL lists, MANIFEST with sha256, and a data card. The texts themselves are not committed.
+- **Contemporary baseline:** `10_compute_baseline.py --contemporary` builds it from Wikipedia plus the contemporary corpus, and `30_score.py --contemporary` scores against it.
+- `30_score.py --outputs-dir` and `--card NAME` let extra scorecards be written without overwriting `scorecard.json`/`.md`.
+- **NORI-X:** 25 extension prompts per written standard, in `configs/prompts_ext.yaml` and `configs/prompts_ext_nn.yaml`.
+  - Registers: news, public information, everyday digital writing, 2025–2026 commentary, and anglicism traps.
+  - Scored like NORI and reported separately.
+- **NORI-A:** 150 Bokmål and 60 Nynorsk anglicism minimal pairs, covering loanwords, calques, word order, orthography and compounds.
+  - They are scored by log-probability preference in `scripts/40_nori_a.py`.
+- **Anglicism density:** `scripts/anglicisms.py` measures it in generated text against native prose, and `scripts/41_anglicisms.py` reports it.
+- `scripts/22_run_openai.py`: a generation runner for OpenAI-compatible servers. Same system prompts and greedy decoding as `20_run_models.py`, and a reasoning block is stripped if present.
+
+### Unchanged
+- `configs/prompts.yaml`, `configs/prompts_nn.yaml`, the v2.1.1 baselines, `metrics.py` and the NORI formula.
+
 ## [2.1.1] - 2026-05-27
 
 Restore the Project Gutenberg supplement to the NB native baseline, with

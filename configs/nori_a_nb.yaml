@@ -1,0 +1,174 @@
+# NORI-A (Bokmål): anglicism minimal pairs, NORI v2.2.
+#
+# Each item is a pair of sentences that differ only in one English
+# interference. `native` is the idiomatic Norwegian sentence; `anglicized`
+# carries a loanword, calque, English word order or English orthography.
+# A model passes an item when it assigns the native sentence a higher total
+# log-probability than the anglicized one (BLiMP-style forced choice).
+# NORI-A = share of items passed, per category and overall, in [0, 100].
+#
+# Written for NORI by Tenki Labs, 2026-12-07. CC-BY-4.0.
+# Categories: loan, calque, order, ortho, compound.
+
+version: "2.2.0"
+lang: nb
+items:
+  # ---------------- loan: English loanword where Norwegian has a word ----------------
+  - {id: a-loan-01, cat: loan, native: "Fristen for å søke er fredag klokka tolv.", anglicized: "Deadlinen for å søke er fredag klokka tolv."}
+  - {id: a-loan-02, cat: loan, native: "Takk for tilbakemeldingen på utkastet.", anglicized: "Takk for feedbacken på utkastet."}
+  - {id: a-loan-03, cat: loan, native: "Vi har et møte med kommunen i morgen.", anglicized: "Vi har et meeting med kommunen i morgen."}
+  - {id: a-loan-04, cat: loan, native: "Hun ga oss en god innsikt i hvordan skolen drives.", anglicized: "Hun ga oss en god insight i hvordan skolen drives."}
+  - {id: a-loan-05, cat: loan, native: "Han mangler de praktiske ferdighetene som trengs.", anglicized: "Han mangler de praktiske skillsene som trengs."}
+  - {id: a-loan-06, cat: loan, native: "Vi trenger en ny tilnærming til problemet.", anglicized: "Vi trenger en ny approach til problemet."}
+  - {id: a-loan-07, cat: loan, native: "Jeg sender en oppdatering når jeg vet mer.", anglicized: "Jeg sender en update når jeg vet mer."}
+  - {id: a-loan-08, cat: loan, native: "Det er et kjent problem med den nye appen.", anglicized: "Det er et kjent issue med den nye appen."}
+  - {id: a-loan-09, cat: loan, native: "Alle berørte parter skal få si sin mening.", anglicized: "Alle stakeholdere skal få si sin mening."}
+  - {id: a-loan-10, cat: loan, native: "Det var egentlig ganske pinlig.", anglicized: "Det var egentlig ganske awkward."}
+  - {id: a-loan-11, cat: loan, native: "Turen var faktisk det beste med hele ferien.", anglicized: "Turen var actually det beste med hele ferien."}
+  - {id: a-loan-12, cat: loan, native: "Valget av gruppe var helt tilfeldig.", anglicized: "Valget av gruppe var helt random."}
+  - {id: a-loan-13, cat: loan, native: "Høydepunktet var konserten på lørdag.", anglicized: "Highlighten var konserten på lørdag."}
+  - {id: a-loan-14, cat: loan, native: "Vi har laget et veikart for de neste tre årene.", anglicized: "Vi har laget et roadmap for de neste tre årene."}
+  - {id: a-loan-15, cat: loan, native: "Laget har et sterkt fellesskap.", anglicized: "Laget har et sterkt community."}
+  - {id: a-loan-16, cat: loan, native: "Nettsiden trenger mer innhold på norsk.", anglicized: "Nettsiden trenger mer content på norsk."}
+  - {id: a-loan-17, cat: loan, native: "Vi tar en oppfølging om to uker.", anglicized: "Vi tar en follow-up om to uker."}
+  - {id: a-loan-18, cat: loan, native: "Prosjektet hadde oppstart i januar.", anglicized: "Prosjektet hadde kickoff i januar."}
+  - {id: a-loan-19, cat: loan, native: "Vi startet med en idémyldring rundt bordet.", anglicized: "Vi startet med en brainstorm rundt bordet."}
+  - {id: a-loan-20, cat: loan, native: "Det er en avveining mellom pris og kvalitet.", anglicized: "Det er en trade-off mellom pris og kvalitet."}
+  - {id: a-loan-21, cat: loan, native: "Kommunen har et rammeverk for slike vurderinger.", anglicized: "Kommunen har et framework for slike vurderinger."}
+  - {id: a-loan-22, cat: loan, native: "Den nye versjonen har en funksjon for deling.", anglicized: "Den nye versjonen har en feature for deling."}
+  - {id: a-loan-23, cat: loan, native: "Lanseringen er satt til neste måned.", anglicized: "Launchen er satt til neste måned."}
+  - {id: a-loan-24, cat: loan, native: "Bruk en emneknagg når du deler bildet.", anglicized: "Bruk en hashtag når du deler bildet."}
+  - {id: a-loan-25, cat: loan, native: "Hun tok et egenbilde foran Nidarosdomen.", anglicized: "Hun tok en selfie foran Nidarosdomen."}
+  - {id: a-loan-26, cat: loan, native: "Takk for innspillet ditt på møtet.", anglicized: "Takk for inputen din på møtet."}
+  - {id: a-loan-27, cat: loan, native: "Omfanget av prosjektet er for stort.", anglicized: "Scopet av prosjektet er for stort."}
+  - {id: a-loan-28, cat: loan, native: "Målet vårt er å halvere utslippene innen 2030.", anglicized: "Goalet vårt er å halvere utslippene innen 2030."}
+  - {id: a-loan-29, cat: loan, native: "Arbeidsmøtet varer hele dagen.", anglicized: "Workshopen varer hele dagen."}
+  - {id: a-loan-30, cat: loan, native: "Det handler mest om innstilling.", anglicized: "Det handler mest om mindset."}
+  - {id: a-loan-31, cat: loan, native: "Ytelsen til laget har vært ujevn i høst.", anglicized: "Performancen til laget har vært ujevn i høst."}
+  - {id: a-loan-32, cat: loan, native: "Nye ansatte får god opplæring de første ukene.", anglicized: "Nye ansatte får god onboarding de første ukene."}
+  - {id: a-loan-33, cat: loan, native: "Det ga oss et skikkelig løft før sesongen.", anglicized: "Det ga oss en skikkelig boost før sesongen."}
+  - {id: a-loan-34, cat: loan, native: "Den største lærdommen var at vi startet for sent.", anglicized: "Den største takeawayen var at vi startet for sent."}
+  - {id: a-loan-35, cat: loan, native: "Vi fikk en god avtale med leverandøren.", anglicized: "Vi fikk en god deal med leverandøren."}
+  - {id: a-loan-36, cat: loan, native: "Uansett må vi bestemme oss før jul.", anglicized: "Anyway må vi bestemme oss før jul."}
+  - {id: a-loan-37, cat: loan, native: "Det var i bunn og grunn en misforståelse.", anglicized: "Det var basically en misforståelse."}
+  - {id: a-loan-38, cat: loan, native: "Han hører på en podkast om historie.", anglicized: "Han hører på en podcast om historie."}
+  - {id: a-loan-39, cat: loan, native: "Resultatet av arbeidet blir en rapport.", anglicized: "Outputen av arbeidet blir en rapport."}
+  - {id: a-loan-40, cat: loan, native: "Dette er det viktigste bruksområdet for verktøyet.", anglicized: "Dette er den viktigste use casen for verktøyet."}
+
+  # ---------------- calque: phrase translated word for word from English ----------------
+  - {id: a-calq-01, cat: calque, native: "Når det gjelder økonomien, er situasjonen stabil.", anglicized: "Når det kommer til økonomien, er situasjonen stabil."}
+  - {id: a-calq-02, cat: calque, native: "Lærerne har mye å si for hvordan elevene trives.", anglicized: "Lærerne spiller en avgjørende rolle for hvordan elevene trives."}
+  - {id: a-calq-03, cat: calque, native: "Merk at kontoret er stengt i romjulen.", anglicized: "Det er viktig å merke seg at kontoret er stengt i romjulen."}
+  - {id: a-calq-04, cat: calque, native: "Nå til dags har nesten alle en smarttelefon.", anglicized: "I dagens samfunn har nesten alle en smarttelefon."}
+  - {id: a-calq-05, cat: calque, native: "Når alt kommer til alt, er det du som bestemmer.", anglicized: "På slutten av dagen er det du som bestemmer."}
+  - {id: a-calq-06, cat: calque, native: "Frivillige betyr mye for lokalmiljøet.", anglicized: "Frivillige gjør en forskjell for lokalmiljøet."}
+  - {id: a-calq-07, cat: calque, native: "I denne artikkelen går vi nærmere inn på reglene.", anglicized: "I denne artikkelen dykker vi ned i reglene."}
+  - {id: a-calq-08, cat: calque, native: "Hei Kari! Jeg håper alt står bra til med deg.", anglicized: "Hei Kari! Jeg håper denne e-posten finner deg vel."}
+  - {id: a-calq-09, cat: calque, native: "Ta gjerne kontakt hvis du har spørsmål.", anglicized: "Ikke nøl med å ta kontakt hvis du har spørsmål."}
+  - {id: a-calq-10, cat: calque, native: "Han trener daglig.", anglicized: "Han trener på daglig basis."}
+  - {id: a-calq-11, cat: calque, native: "Vi må ta tak i problemet før det vokser.", anglicized: "Vi må adressere problemet før det vokser."}
+  - {id: a-calq-12, cat: calque, native: "Regjeringen klarte ikke å innfri løftene.", anglicized: "Regjeringen klarte ikke å levere på løftene."}
+  - {id: a-calq-13, cat: calque, native: "Kan du se på rapporten før møtet?", anglicized: "Kan du ta en titt på rapporten før møtet?"}
+  - {id: a-calq-14, cat: calque, native: "Toget var forsinket, og derfor kom vi for sent.", anglicized: "Toget var forsinket, hvilket betyr at vi kom for sent."}
+  - {id: a-calq-15, cat: calque, native: "Kort sagt var det en vellykket dag.", anglicized: "For å oppsummere var det en vellykket dag."}
+  - {id: a-calq-16, cat: calque, native: "Nå som alt skjer på nett, blir personvern viktigere.", anglicized: "I en verden der alt skjer på nett, blir personvern viktigere."}
+  - {id: a-calq-17, cat: calque, native: "Jeg ble født i Tromsø i 1990.", anglicized: "Jeg var født i Tromsø i 1990."}
+  - {id: a-calq-18, cat: calque, native: "Forklaringen hans henger ikke på greip.", anglicized: "Forklaringen hans gjør ikke sense."}
+  - {id: a-calq-19, cat: calque, native: "Refleks er helt nødvendig når det er mørkt.", anglicized: "Refleks er et must når det er mørkt."}
+  - {id: a-calq-20, cat: calque, native: "Vi er enige om hva som skal skje videre.", anglicized: "Vi er på samme side om hva som skal skje videre."}
+  - {id: a-calq-21, cat: calque, native: "Vi må tenke nytt om hvordan vi bruker tiden.", anglicized: "Vi må tenke utenfor boksen om hvordan vi bruker tiden."}
+  - {id: a-calq-22, cat: calque, native: "Det var nesten umulig å få tak i billetter.", anglicized: "Det var mer eller mindre umulig å få tak i billetter."}
+  - {id: a-calq-23, cat: calque, native: "Saken ble behandlet i bystyret i går.", anglicized: "Saken tok plass i bystyret i går."}
+  - {id: a-calq-24, cat: calque, native: "Konserten finner sted i Grieghallen.", anglicized: "Konserten tar sted i Grieghallen."}
+  - {id: a-calq-25, cat: calque, native: "Jeg gleder meg til å høre fra deg.", anglicized: "Jeg ser fram til å høre tilbake fra deg."}
+  - {id: a-calq-26, cat: calque, native: "Hun er utdannet sykepleier.", anglicized: "Hun er en utdannet sykepleier."}
+  - {id: a-calq-27, cat: calque, native: "Han jobber som lærer i Bodø.", anglicized: "Han jobber som en lærer i Bodø."}
+  - {id: a-calq-28, cat: calque, native: "Jeg har bodd her i ti år.", anglicized: "Jeg har bodd her for ti år."}
+  - {id: a-calq-29, cat: calque, native: "Det tar to timer å kjøre dit.", anglicized: "Det tar to timer for å kjøre dit."}
+  - {id: a-calq-30, cat: calque, native: "Han spurte om jeg ville bli med.", anglicized: "Han spurte hvis jeg ville bli med."}
+  - {id: a-calq-31, cat: calque, native: "Det er lett å glemme hvor heldige vi er.", anglicized: "Det er lett å glemme hvor lykkelige vi er."}
+  - {id: a-calq-32, cat: calque, native: "Hun studerer ved Universitetet i Oslo.", anglicized: "Hun studerer ved Universitetet av Oslo."}
+  - {id: a-calq-33, cat: calque, native: "Jeg er enig med deg.", anglicized: "Jeg er enig til deg."}
+  - {id: a-calq-34, cat: calque, native: "Til syvende og sist kommer det an på været.", anglicized: "Til syvende og sist kommer det ned til været."}
+  - {id: a-calq-35, cat: calque, native: "Dette var hans første tur til fjells.", anglicized: "Dette var hans første tur til fjellene."}
+  - {id: a-calq-36, cat: calque, native: "Hun er god til å lage mat.", anglicized: "Hun er god på å lage mat."}
+  - {id: a-calq-37, cat: calque, native: "Det er ikke verdt bryet.", anglicized: "Det er ikke verdt det."}
+  - {id: a-calq-38, cat: calque, native: "Hei, hva heter du?", anglicized: "Hei, hva er navnet ditt?"}
+  - {id: a-calq-39, cat: calque, native: "Det spiller ingen rolle for meg.", anglicized: "Jeg kunne ikke brydd meg mindre."}
+  - {id: a-calq-40, cat: calque, native: "Det er på tide å dra hjem.", anglicized: "Det er tid for å dra hjem."}
+
+  # ---------------- order: English word order ----------------
+  - {id: a-ord-01, cat: order, native: "Jeg vet at han ikke kommer i kveld.", anglicized: "Jeg vet at han kommer ikke i kveld."}
+  - {id: a-ord-02, cat: order, native: "Hun sa at hun alltid hadde likt byen.", anglicized: "Hun sa at hun hadde alltid likt byen."}
+  - {id: a-ord-03, cat: order, native: "Det er en bok som jeg aldri har lest.", anglicized: "Det er en bok som jeg har aldri lest."}
+  - {id: a-ord-04, cat: order, native: "Hvis du ikke rekker bussen, kan du ringe meg.", anglicized: "Hvis du rekker ikke bussen, kan du ringe meg."}
+  - {id: a-ord-05, cat: order, native: "I går regnet det hele dagen.", anglicized: "I går det regnet hele dagen."}
+  - {id: a-ord-06, cat: order, native: "Om vinteren går vi mye på ski.", anglicized: "Om vinteren vi går mye på ski."}
+  - {id: a-ord-07, cat: order, native: "Etter middag tok vi en tur langs sjøen.", anglicized: "Etter middag vi tok en tur langs sjøen."}
+  - {id: a-ord-08, cat: order, native: "Derfor må vi starte tidlig.", anglicized: "Derfor vi må starte tidlig."}
+  - {id: a-ord-09, cat: order, native: "Når jeg kommer hjem, skal jeg lage mat.", anglicized: "Når jeg kommer hjem, jeg skal lage mat."}
+  - {id: a-ord-10, cat: order, native: "Hun lurte på hvorfor han ikke svarte.", anglicized: "Hun lurte på hvorfor svarte han ikke."}
+  - {id: a-ord-11, cat: order, native: "Han spurte hvor stasjonen lå.", anglicized: "Han spurte hvor lå stasjonen."}
+  - {id: a-ord-12, cat: order, native: "Vi håper at dere også kan komme.", anglicized: "Vi håper at dere kan også komme."}
+  - {id: a-ord-13, cat: order, native: "Det var en sommer som vi ofte snakker om.", anglicized: "Det var en sommer som vi snakker ofte om."}
+  - {id: a-ord-14, cat: order, native: "Mens hun ikke var hjemme, kom pakken.", anglicized: "Mens hun var ikke hjemme, kom pakken."}
+  - {id: a-ord-15, cat: order, native: "Heldigvis var det ingen som ble skadet.", anglicized: "Heldigvis det var ingen som ble skadet."}
+  - {id: a-ord-16, cat: order, native: "Plutselig sto han i døra.", anglicized: "Plutselig han sto i døra."}
+  - {id: a-ord-17, cat: order, native: "Hvorfor kom du ikke i går?", anglicized: "Hvorfor du kom ikke i går?"}
+  - {id: a-ord-18, cat: order, native: "Vi fant ut at bussen ikke gikk.", anglicized: "Vi fant ut at bussen gikk ikke."}
+  - {id: a-ord-19, cat: order, native: "Neste år skal vi bygge nytt hus.", anglicized: "Neste år vi skal bygge nytt hus."}
+  - {id: a-ord-20, cat: order, native: "Selv om det ikke var lov, gjorde han det.", anglicized: "Selv om det var ikke lov, gjorde han det."}
+  - {id: a-ord-21, cat: order, native: "Hun forklarte hva som var galt.", anglicized: "Hun forklarte hva var galt."}
+  - {id: a-ord-22, cat: order, native: "Klokka sju i morges ringte telefonen.", anglicized: "Klokka sju i morges telefonen ringte."}
+  - {id: a-ord-23, cat: order, native: "Vi visste at de bare hadde to dager igjen.", anglicized: "Vi visste at de hadde bare to dager igjen."}
+  - {id: a-ord-24, cat: order, native: "På Vestlandet regner det mye om høsten.", anglicized: "På Vestlandet det regner mye om høsten."}
+  - {id: a-ord-25, cat: order, native: "Jeg lurer på om de allerede har reist.", anglicized: "Jeg lurer på om de har allerede reist."}
+
+  # ---------------- ortho: English orthography and typography ----------------
+  - {id: a-orth-01, cat: ortho, native: "Olas bil står parkert utenfor.", anglicized: "Ola's bil står parkert utenfor."}
+  - {id: a-orth-02, cat: ortho, native: "Norges største innsjø er Mjøsa.", anglicized: "Norge's største innsjø er Mjøsa."}
+  - {id: a-orth-03, cat: ortho, native: "Møtet er flyttet til tirsdag.", anglicized: "Møtet er flyttet til Tirsdag."}
+  - {id: a-orth-04, cat: ortho, native: "Skolen starter igjen i august.", anglicized: "Skolen starter igjen i August."}
+  - {id: a-orth-05, cat: ortho, native: "Hun er norsk, men bor i Sverige.", anglicized: "Hun er Norsk, men bor i Sverige."}
+  - {id: a-orth-06, cat: ortho, native: "Han snakker engelsk og spansk.", anglicized: "Han snakker Engelsk og Spansk."}
+  - {id: a-orth-07, cat: ortho, native: "Renten ble satt opp med 0,25 prosentpoeng.", anglicized: "Renten ble satt opp med 0.25 prosentpoeng."}
+  - {id: a-orth-08, cat: ortho, native: "Billetten koster 1500 kroner.", anglicized: "Billetten koster 1,500 kroner."}
+  - {id: a-orth-09, cat: ortho, native: "Vi har tre pc-er på kontoret.", anglicized: "Vi har tre PC's på kontoret."}
+  - {id: a-orth-10, cat: ortho, native: "Boka heter «Sult» og kom ut i 1890.", anglicized: "Boka heter “Sult” og kom ut i 1890."}
+  - {id: a-orth-11, cat: ortho, native: "Møtet starter kl. 14.30.", anglicized: "Møtet starter kl. 2:30 pm."}
+  - {id: a-orth-12, cat: ortho, native: "Søknaden må være levert innen 7. desember.", anglicized: "Søknaden må være levert innen desember 7."}
+  - {id: a-orth-13, cat: ortho, native: "Årets beste bøker", anglicized: "Årets Beste Bøker"}
+  - {id: a-orth-14, cat: ortho, native: "Slik søker du om barnehageplass", anglicized: "Slik Søker Du Om Barnehageplass"}
+  - {id: a-orth-15, cat: ortho, native: "Vi leste om andre verdenskrig på skolen.", anglicized: "Vi leste om Andre Verdenskrig på skolen."}
+  - {id: a-orth-16, cat: ortho, native: "Vi feiret jul hos besteforeldrene mine.", anglicized: "Vi feiret Jul hos besteforeldrene mine."}
+  - {id: a-orth-17, cat: ortho, native: "Han er kristen og går i kirken hver søndag.", anglicized: "Han er Kristen og går i kirken hver søndag."}
+  - {id: a-orth-18, cat: ortho, native: "Prisen steg med 3,5 prosent i fjor.", anglicized: "Prisen steg med 3.5 prosent i fjor."}
+  - {id: a-orth-19, cat: ortho, native: "Barnas rettigheter må tas på alvor.", anglicized: "Barnas' rettigheter må tas på alvor."}
+  - {id: a-orth-20, cat: ortho, native: "Det bor omtrent 5,6 millioner mennesker i Norge.", anglicized: "Det bor omtrent 5.6 millioner mennesker i Norge."}
+  - {id: a-orth-21, cat: ortho, native: "Han jobber i Statens vegvesen.", anglicized: "Han jobber i Statens Vegvesen."}
+  - {id: a-orth-22, cat: ortho, native: "Hun er 1,72 meter høy.", anglicized: "Hun er 1.72 meter høy."}
+  - {id: a-orth-23, cat: ortho, native: "Mammas bil er rød.", anglicized: "Mamma's bil er rød."}
+  - {id: a-orth-24, cat: ortho, native: "Jeg kjøpte epler, pærer og bananer.", anglicized: "Jeg kjøpte epler, pærer, og bananer."}
+  - {id: a-orth-25, cat: ortho, native: "Det koster 10 000 kroner.", anglicized: "Det koster 10,000 kroner."}
+
+  # ---------------- compound: særskriving (English-style split compounds) ----------------
+  - {id: a-comp-01, cat: compound, native: "Vi trenger flere sykepleiere i hjemmetjenesten.", anglicized: "Vi trenger flere syke pleiere i hjemme tjenesten."}
+  - {id: a-comp-02, cat: compound, native: "Hun kjøpte en ny vaskemaskin.", anglicized: "Hun kjøpte en ny vaske maskin."}
+  - {id: a-comp-03, cat: compound, native: "Skolebussen var forsinket i dag.", anglicized: "Skole bussen var forsinket i dag."}
+  - {id: a-comp-04, cat: compound, native: "Strømprisen har steget kraftig i vinter.", anglicized: "Strøm prisen har steget kraftig i vinter."}
+  - {id: a-comp-05, cat: compound, native: "Han jobber som lastebilsjåfør.", anglicized: "Han jobber som lastebil sjåfør."}
+  - {id: a-comp-06, cat: compound, native: "Kommunestyret vedtok budsjettet.", anglicized: "Kommune styret vedtok budsjettet."}
+  - {id: a-comp-07, cat: compound, native: "Vi spiste lammestek til middag.", anglicized: "Vi spiste lamme stek til middag."}
+  - {id: a-comp-08, cat: compound, native: "Røykfritt område.", anglicized: "Røyk fritt område."}
+  - {id: a-comp-09, cat: compound, native: "Barnehageplassen ble endelig klar.", anglicized: "Barnehage plassen ble endelig klar."}
+  - {id: a-comp-10, cat: compound, native: "Han er en dyktig fotballspiller.", anglicized: "Han er en dyktig fotball spiller."}
+  - {id: a-comp-11, cat: compound, native: "Togstreiken rammet mange pendlere.", anglicized: "Tog streiken rammet mange pendlere."}
+  - {id: a-comp-12, cat: compound, native: "Hun leste en lang avisartikkel om klima.", anglicized: "Hun leste en lang avis artikkel om klima."}
+  - {id: a-comp-13, cat: compound, native: "Vi trenger en ny datamaskin på kontoret.", anglicized: "Vi trenger en ny data maskin på kontoret."}
+  - {id: a-comp-14, cat: compound, native: "Sommerferien var altfor kort.", anglicized: "Sommer ferien var altfor kort."}
+  - {id: a-comp-15, cat: compound, native: "Han har jobbet som helsearbeider i tjue år.", anglicized: "Han har jobbet som helse arbeider i tjue år."}
+  - {id: a-comp-16, cat: compound, native: "Kollektivtrafikken i byen er god.", anglicized: "Kollektiv trafikken i byen er god."}
+  - {id: a-comp-17, cat: compound, native: "Lammekjøtt er dyrt i år.", anglicized: "Lamme kjøtt er dyrt i år."}
+  - {id: a-comp-18, cat: compound, native: "Hun bestilte en dobbeltseng.", anglicized: "Hun bestilte en dobbel seng."}
+  - {id: a-comp-19, cat: compound, native: "Hun er en erfaren barneskolelærer.", anglicized: "Hun er en erfaren barneskole lærer."}
+  - {id: a-comp-20, cat: compound, native: "Sentrumsgata er stengt for biler.", anglicized: "Sentrum gata er stengt for biler."}

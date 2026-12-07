@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
-[![Version](https://img.shields.io/badge/version-2.1.1-green.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-2.2.0-green.svg)](CHANGELOG.md)
 [![Validate submission](https://github.com/tenki-labs/nori/actions/workflows/validate-submission.yml/badge.svg)](https://github.com/tenki-labs/nori/actions/workflows/validate-submission.yml)
 
 **NOR**wegian **I**diomatic. A reproducible benchmark that measures how natively Norwegian an LLM's Norwegian output actually is.
@@ -46,6 +46,16 @@ The headline number on each is the **NORI score** (`[0, 100]`, higher is more na
 - Both Qwen models continue to collapse on the Bokmaal-to-Nynorsk transition. Qwen 3B's NN modal-particle rate falls to 0.15 per 1000 words against a native NN baseline of 2.79 per 1000 words: when prompted in Nynorsk, the model continues to write in Bokmaal-shaped prose with NN orthography sprinkled on top.
 
 To submit a new model to either leaderboard, see [CONTRIBUTING.md](CONTRIBUTING.md). Submissions go under `data/outputs/<model_id>/` for Bokmaal and `data/outputs_nn/<model_id>/` for Nynorsk. Either or both languages may be submitted in the same PR.
+
+## New in v2.2
+
+v2.2 adds four things without changing NORI itself, so v2.1.1 scores stay
+comparable. Details are in [docs/NORI_v2.2.md](docs/NORI_v2.2.md).
+
+* **Contemporary baseline.** A second native reference: Wikipedia plus 904k words of 2025–2026 government prose (regjeringen.no, NLOD 2.0) in Bokmål and Nynorsk. Score against it with `30_score.py --contemporary`.
+* **NORI-X.** 25 extra prompts per written standard in contemporary registers: news, public information, everyday digital writing, current commentary, and anglicism traps. Scored like NORI and reported separately.
+* **NORI-A.** 150 Bokmål and 60 Nynorsk minimal pairs (loanword, calque, English word order, English orthography, split compounds), scored by log-probability preference.
+* **Anglicism density.** English loanwords, calques, orthography and word order per 1,000 words of generated text, against native prose.
 
 ## Why NORI
 
@@ -157,7 +167,7 @@ The standout signal is still the simplification axis (0.05 and 0.007). Both mode
 
 The V2 violation heuristic is still noisy on absolute terms. v2.0 filters out interrogatives, imperatives, and sentence fragments (issue [#1](https://github.com/tenki-labs/nori/issues/1)), which drops the native baseline from 34 percent in v1.0 to 30 percent (Bokmaal) and 17 percent (Nynorsk). The remaining noise is parser-side: the spaCy dependency parser sometimes attaches topicalized phrases as multiple constituents, inflating the "things before the verb" count. Relative model-to-baseline comparison is meaningful, but the absolute V2 rate should not be read as "this percent of clauses violate V2." A more precise implementation would inspect spaCy constituent boundaries directly rather than counting child tokens.
 
-The reference corpus has translation drift. Norwegian Wikipedia includes some articles that are translated from English versions, and from v2.1.0 onward Wikipedia is the only NB reference source (the Project Gutenberg supplement was withdrawn because the hard-coded PG IDs in v0.1 through v2.0 resolved to non-Norwegian works; see [CHANGELOG.md](CHANGELOG.md)). A future iteration should add modern newspaper editorials (for example via the National Library of Norway's bokhylla.no archive under research license) and verified Norwegian-language Gutenberg editions back to the reference. The v2.0 `--baseline-mapping` flag (issue [#5](https://github.com/tenki-labs/nori/issues/5)) lets you score against per-source baselines once additional sources are available.
+The reference corpus has translation drift. Norwegian Wikipedia includes some articles that are translated from English versions, and from v2.1.0 onward Wikipedia is the only NB reference source (the Project Gutenberg supplement was withdrawn because the hard-coded PG IDs in v0.1 through v2.0 resolved to non-Norwegian works; see [CHANGELOG.md](CHANGELOG.md)). v2.2 adds a contemporary public-sector reference (see above) as a second baseline. A future iteration should add modern newspaper editorials (for example via the National Library of Norway's bokhylla.no archive under research license) and verified Norwegian-language Gutenberg editions back to the reference. The v2.0 `--baseline-mapping` flag (issue [#5](https://github.com/tenki-labs/nori/issues/5)) lets you score against per-source baselines once additional sources are available.
 
 There is no native-speaker calibration of tolerances yet. The composite score's tolerances are chosen empirically from the reference corpus's distribution. They have not been calibrated against human "this feels native vs translated" judgments. The v2.0 `--human` scoring path (issue [#3](https://github.com/tenki-labs/nori/issues/3)) is ready to anchor the leaderboard against native human writers; the shipped release does not yet include human-written outputs. Until human writers are added, NORI scores are *relative* numbers against the specific native reference we built; they are useful for comparing models against each other, less useful as standalone quality claims.
 

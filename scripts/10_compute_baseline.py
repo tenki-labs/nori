@@ -42,6 +42,37 @@ def load_documents(path: Path, max_chars_per_doc: int = 12000) -> list[str]:
     return docs
 
 
+def contemporary_baseline(lang: str):
+    """NORI v2.2: Wikipedia plus contemporary public-sector prose (2025-2026)."""
+    wiki_label = "wikipedia_no" if lang == "nb" else "wikipedia_nn"
+    sources = {
+        wiki_label: load_documents(REF_DIR / f"{wiki_label}.jsonl"),
+        f"contemporary_{lang}": load_documents(ROOT / "data" / "contemporary" / f"contemporary_{lang}.jsonl"),
+    }
+    all_m, serialised = [], {}
+    for label, docs in sources.items():
+        per_doc = []
+        for text in docs:
+            try:
+                per_doc.append(measure_text(text, lang=lang))
+            except Exception as e:  # noqa: BLE001
+                print(f"    skip doc: {type(e).__name__}: {e}")
+        all_m += per_doc
+        cm = aggregate(per_doc)
+        serialised[label] = _to_dict(cm)
+        print(f"  {label}: {cm.n_documents} docs, {cm.total_words:,} words")
+    combined = aggregate(all_m)
+    serialised["_combined"] = _to_dict(combined)
+    serialised["_combined"]["sentence_length_distribution_sample"] = (
+        combined.sentence_length_distribution[:5000])
+    out = ROOT / "results" / ("baseline_native_contemporary.json" if lang == "nb"
+                              else "baseline_native_contemporary_nn.json")
+    with open(out, "w", encoding="utf-8") as f:
+        json.dump({"results": serialised, "config": {"lang": lang, "variant": "contemporary"}},
+                  f, indent=2, ensure_ascii=False, default=str)
+    print(f"wrote {out}")
+
+
 def main():
     import argparse
     ap = argparse.ArgumentParser()
@@ -51,9 +82,16 @@ def main():
                     help="Use the MODERN native reference (NCC public-sector/web "
                          ">=2015 + modern Wikipedia) instead of archaic Gutenberg "
                          "literature. Writes baseline_native_modern[_nn].json.")
+    ap.add_argument("--contemporary", action="store_true",
+                    help="NORI v2.2: Wikipedia + the contemporary corpus "
+                         "(data/contemporary/contemporary_{nb,nn}.jsonl, "
+                         "regjeringen.no 2025-2026, NLOD 2.0). Writes "
+                         "baseline_native_contemporary[_nn].json.")
     args = ap.parse_args()
 
     seed_all(42)
+    if args.contemporary:
+        return contemporary_baseline(args.lang)
     tag = "MODERN " if args.modern else ""
     print(f"Computing {tag}native-Norwegian baseline (lang={args.lang})\n")
 

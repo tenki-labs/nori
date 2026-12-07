@@ -31,7 +31,7 @@ keywords:
   - low-resource-nlp
   - tenki
 license: MIT
-version: "2.1.1"
+version: "2.2.0"
 date-released: 2026-05-27
 preferred-citation:
   type: software
@@ -41,4 +41,4 @@ preferred-citation:
   title: "NORI: A Translation-Universals Benchmark for Norwegian LLMs"
   year: 2026
   url: "https://github.com/tenki-labs/nori"
-  version: "2.1.1"
+  version: "2.2.0"

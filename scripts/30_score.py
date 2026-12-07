@@ -35,7 +35,10 @@ def load_baseline(lang: str, source_key: str = "_combined") -> CorpusMetrics:
     distribution. NORI v2 issue #5: per-register scoring uses keys like
     'wikipedia_no' or 'gutenberg_no' instead.
     """
-    if globals().get("_MODERN"):
+    if globals().get("_CONTEMPORARY"):
+        fname = ("baseline_native_contemporary.json" if lang == "nb"
+                 else "baseline_native_contemporary_nn.json")
+    elif globals().get("_MODERN"):
         fname = "baseline_native_modern.json" if lang == "nb" else "baseline_native_modern_nn.json"
     else:
         fname = "baseline_native.json" if lang == "nb" else "baseline_native_nn.json"
@@ -145,9 +148,24 @@ def main():
                     help="Score against the MODERN native baseline "
                          "(baseline_native_modern[_nn].json) instead of the "
                          "archaic-literature baseline.")
+    ap.add_argument("--outputs-dir", type=str, default=None,
+                    help="NORI v2.2: score the model folders under this "
+                         "directory instead of data/outputs[_nn] (e.g. "
+                         "data/outputs_ext for the NORI-X extension prompts).")
+    ap.add_argument("--card", type=str, default=None,
+                    help="NORI v2.2: write results/scorecard_<card>.json/.md "
+                         "instead of the default scorecard files, so an "
+                         "extension or a local run never overwrites the "
+                         "leaderboard card.")
+    ap.add_argument("--contemporary", action="store_true",
+                    help="NORI v2.2: score against the contemporary baseline "
+                         "(baseline_native_contemporary[_nn].json: Wikipedia + "
+                         "regjeringen.no 2025-2026).")
     args = ap.parse_args()
     if args.modern:
         globals()["_MODERN"] = True
+    if args.contemporary:
+        globals()["_CONTEMPORARY"] = True
 
     seeds = [int(s) for s in args.seeds.split(",")] if args.seeds else None
     baseline_mapping = None
@@ -177,6 +195,14 @@ def main():
         title = "NORI" if args.lang == "nb" else "NORI-NN"
 
     out_dir = ROOT / "data" / out_dir_name
+    if args.outputs_dir:
+        out_dir = Path(args.outputs_dir)
+        if not out_dir.is_absolute():
+            out_dir = ROOT / out_dir
+    if args.card:
+        score_filename_json = f"scorecard_{args.card}.json"
+        score_filename_md = f"scorecard_{args.card}.md"
+        title = f"{title} ({args.card})"
     if not out_dir.exists():
         print(f"No directory at {out_dir}, nothing to score.")
         if args.human:

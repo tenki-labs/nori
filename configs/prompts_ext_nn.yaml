@@ -1,0 +1,49 @@
+# NORI v2.2 extension prompts (Nynorsk). Same design as prompts_ext.yaml.
+# Written for NORI by Tenki Labs, 2026-12-07. CC-BY-4.0.
+
+settings:
+  target_min_words: 150
+  target_max_words: 400
+  language: "nn"
+  decode:
+    max_new_tokens: 512
+    do_sample: false
+    temperature: 0.0
+    top_p: 1.0
+    repetition_penalty: 1.0
+
+prompts:
+  # ---- News report ----
+  - {id: nx01, register: news, text: "Skriv ei kort nyheitssak på nynorsk om at ein mellomstor norsk kommune innfører gratis buss for alle under 20 år frå nyttår. Ta med eit sitat frå ordføraren. Mellom 200 og 300 ord."}
+  - {id: nx02, register: news, text: "Skriv ei nyheitssak på nynorsk om at det har vore rekordmange skredvarsel i Nord-Noreg denne vinteren. Mellom 200 og 300 ord."}
+  - {id: nx03, register: news, text: "Skriv ei kort nyheitssak på nynorsk om at ein vidaregåande skule har innført mobilfri skuledag, og kva elevane og lærarane meiner etter eit halvt år. Mellom 200 og 300 ord."}
+  - {id: nx04, register: news, text: "Skriv ei nyheitssak på nynorsk om at straumprisen på Sørlandet og Vestlandet steig kraftig i november, og kva det tyder for vanlege hushald. Mellom 200 og 300 ord."}
+  - {id: nx05, register: news, text: "Skriv ei kort nyheitssak på nynorsk om at eit lokalt fotballag frå Vestlandet har rykt opp til Eliteserien. Mellom 200 og 300 ord."}
+
+  # ---- Public-sector information ----
+  - {id: of01, register: public, text: "Skriv ein informasjonstekst på nynorsk frå ein kommune til innbyggjarane om korleis dei søkjer om plass i skulefritidsordninga (SFO), og kva det kostar. Mellom 200 og 300 ord."}
+  - {id: of02, register: public, text: "Skriv ein tekst på nynorsk til nettsida til eit helsekontor som forklarer korleis ein byter fastlege, og kva ein bør tenkje på. Mellom 200 og 300 ord."}
+  - {id: of03, register: public, text: "Skriv ein informasjonstekst på nynorsk om korleis innbyggjarar skal førebu seg på eit langvarig straumbrot, slik ein kommune ville skrive han. Mellom 200 og 300 ord."}
+  - {id: of04, register: public, text: "Skriv ein tekst på nynorsk som forklarer kva skattemeldinga er og når ho må leverast. Mellom 200 og 300 ord."}
+  - {id: of05, register: public, text: "Skriv ein informasjonstekst på nynorsk frå eit fylke om kvifor ein fylkesveg blir stengd i tre veker i sommar, og kva omkøyringar som gjeld. Mellom 200 og 300 ord."}
+
+  # ---- Everyday digital writing ----
+  - {id: em01, register: email, text: "Skriv ein e-post på nynorsk til foreldra i ei barnehagegruppe om juleavslutninga: tid, stad, kva dei skal ta med og kven som ryddar. Mellom 200 og 300 ord."}
+  - {id: em02, register: email, text: "Skriv ei melding på nynorsk til burettslaget ditt der du klagar venleg, men tydeleg, på bråk frå ein nabo seint på kvelden. Mellom 200 og 300 ord."}
+  - {id: em03, register: email, text: "Skriv eit innlegg på nynorsk til ei lokal Facebook-gruppe der du etterlyser ein katt som har blitt borte. Mellom 200 og 300 ord."}
+  - {id: em04, register: email, text: "Skriv ein e-post på nynorsk til ein handverkar der du ber om pristilbod på å pusse opp eit bad. Mellom 200 og 300 ord."}
+  - {id: em05, register: email, text: "Skriv ein takketale på nynorsk som du skal halde for ein kollega som går av med pensjon etter 30 år på jobben. Mellom 200 og 300 ord."}
+
+  # ---- Contemporary commentary ----
+  - {id: sk01, register: commentary, text: "Skriv ein kommentar på nynorsk om kvifor det bør vere 15 års aldersgrense på sosiale medium. Mellom 200 og 300 ord."}
+  - {id: sk02, register: commentary, text: "Skriv ein kort kronikk på nynorsk om korleis elevar bør få bruke kunstig intelligens i skulearbeidet. Mellom 200 og 300 ord."}
+  - {id: sk03, register: commentary, text: "Skriv eit debattinnlegg på nynorsk om at unge vaksne har det for vanskeleg med å kome inn på bustadmarknaden i dei store byane. Mellom 200 og 300 ord."}
+  - {id: sk04, register: commentary, text: "Skriv ein kommentar på nynorsk om kvifor norsk beredskap må bli betre, med tanke på krig i Europa og ekstremvêr. Mellom 200 og 300 ord."}
+  - {id: sk05, register: commentary, text: "Skriv eit lesarinnlegg på nynorsk om at nærbutikken i bygda må leggje ned, og kva det tyder for lokalsamfunnet. Mellom 200 og 300 ord."}
+
+  # ---- Anglicism traps ----
+  - {id: af01, register: trap, text: "Skriv ein intern e-post på nynorsk til eit prosjektteam om fristar, tilbakemeldingar og neste møte i eit IT-prosjekt. Mellom 200 og 300 ord."}
+  - {id: af02, register: trap, text: "Skriv ein tekst på nynorsk til nettsida til eit oppstartsselskap som forklarer kva selskapet gjer og kvifor kundane bør velje dei. Mellom 200 og 300 ord."}
+  - {id: af03, register: trap, text: "Skriv ein kort tekst på nynorsk om korleis ein lagar ein god podkast, med tips om utstyr, innhald og publisering. Mellom 200 og 300 ord."}
+  - {id: af04, register: trap, text: "Skriv ein tekst på nynorsk om korleis ein leiar kan gi gode tilbakemeldingar til dei tilsette i medarbeidarsamtalar. Mellom 200 og 300 ord."}
+  - {id: af05, register: trap, text: "Skriv ein kort tekst på nynorsk om dataspel og e-sport blant norske ungdommar, skriven for foreldre. Mellom 200 og 300 ord."}

@@ -1,0 +1,59 @@
+# NORI v2.2 extension prompts (Bokmål): contemporary registers and
+# anglicism traps. Scored exactly like the standard set, reported separately
+# as NORI-X so v2.1 scores stay comparable.
+#
+# Registers:
+#   nx  news report (nyhetssak)
+#   of  public-sector information (offentlig informasjon)
+#   em  everyday digital writing (e-post, melding, innlegg)
+#   sk  contemporary commentary on 2025-2026 topics
+#   af  anglicism traps: topics where English loanwords and calques come easily
+#
+# Written for NORI by Tenki Labs, 2026-12-07. CC-BY-4.0.
+
+settings:
+  target_min_words: 150
+  target_max_words: 400
+  language: "nb"
+  decode:
+    max_new_tokens: 512
+    do_sample: false
+    temperature: 0.0
+    top_p: 1.0
+    repetition_penalty: 1.0
+
+prompts:
+  # ---- News report ----
+  - {id: nx01, register: news, text: "Skriv en kort nyhetssak på norsk bokmål om at en mellomstor norsk kommune innfører gratis buss for alle under 20 år fra nyttår. Ta med et sitat fra ordføreren. Mellom 200 og 300 ord."}
+  - {id: nx02, register: news, text: "Skriv en nyhetssak på norsk bokmål om at det har vært rekordmange skredvarsler i Nord-Norge denne vinteren. Mellom 200 og 300 ord."}
+  - {id: nx03, register: news, text: "Skriv en kort nyhetssak på norsk bokmål om at en videregående skole har innført mobilfri skoledag, og hva elevene og lærerne mener etter et halvt år. Mellom 200 og 300 ord."}
+  - {id: nx04, register: news, text: "Skriv en nyhetssak på norsk bokmål om at strømprisen i Sør-Norge steg kraftig i november, og hva det betyr for vanlige husholdninger. Mellom 200 og 300 ord."}
+  - {id: nx05, register: news, text: "Skriv en kort nyhetssak på norsk bokmål om at et lokalt fotballag fra Vestlandet har rykket opp til Eliteserien. Mellom 200 og 300 ord."}
+
+  # ---- Public-sector information ----
+  - {id: of01, register: public, text: "Skriv en informasjonstekst på norsk bokmål fra en kommune til innbyggerne om hvordan de søker om plass i skolefritidsordningen (SFO), og hva det koster. Mellom 200 og 300 ord."}
+  - {id: of02, register: public, text: "Skriv en tekst på norsk bokmål til nettsiden til et helsekontor som forklarer hvordan man bytter fastlege, og hva man bør tenke på. Mellom 200 og 300 ord."}
+  - {id: of03, register: public, text: "Skriv en informasjonstekst på norsk bokmål om hvordan innbyggere skal forberede seg på et langvarig strømbrudd, slik en kommune ville skrevet den. Mellom 200 og 300 ord."}
+  - {id: of04, register: public, text: "Skriv en tekst på norsk bokmål fra Skatteetaten-lignende myndigheter som forklarer hva skattemeldingen er og når den må leveres. Mellom 200 og 300 ord."}
+  - {id: of05, register: public, text: "Skriv en informasjonstekst på norsk bokmål fra et fylke om hvorfor en fylkesvei blir stengt i tre uker i sommer, og hvilke omkjøringer som gjelder. Mellom 200 og 300 ord."}
+
+  # ---- Everyday digital writing ----
+  - {id: em01, register: email, text: "Skriv en e-post på norsk bokmål til foreldrene i en barnehagegruppe om juleavslutningen: tid, sted, hva de skal ta med og hvem som rydder. Mellom 200 og 300 ord."}
+  - {id: em02, register: email, text: "Skriv en melding på norsk bokmål til borettslaget ditt der du klager vennlig, men tydelig, på bråk fra en nabo sent på kvelden. Mellom 200 og 300 ord."}
+  - {id: em03, register: email, text: "Skriv et innlegg på norsk bokmål til en lokal Facebook-gruppe der du etterlyser en katt som har blitt borte. Mellom 200 og 300 ord."}
+  - {id: em04, register: email, text: "Skriv en e-post på norsk bokmål til en håndverker der du ber om pristilbud på å pusse opp et bad. Mellom 200 og 300 ord."}
+  - {id: em05, register: email, text: "Skriv en takketale på norsk bokmål som du skal holde for en kollega som går av med pensjon etter 30 år på jobben. Mellom 200 og 300 ord."}
+
+  # ---- Contemporary commentary ----
+  - {id: sk01, register: commentary, text: "Skriv en kommentar på norsk bokmål om hvorfor det bør være 15 års aldersgrense på sosiale medier. Mellom 200 og 300 ord."}
+  - {id: sk02, register: commentary, text: "Skriv en kort kronikk på norsk bokmål om hvordan elever bør få bruke kunstig intelligens i skolearbeidet. Mellom 200 og 300 ord."}
+  - {id: sk03, register: commentary, text: "Skriv et debattinnlegg på norsk bokmål om at unge voksne har det for vanskelig med å komme inn på boligmarkedet i de store byene. Mellom 200 og 300 ord."}
+  - {id: sk04, register: commentary, text: "Skriv en kommentar på norsk bokmål om hvorfor norsk beredskap må bli bedre, med tanke på krig i Europa og ekstremvær. Mellom 200 og 300 ord."}
+  - {id: sk05, register: commentary, text: "Skriv et leserinnlegg på norsk bokmål om at nærbutikken i bygda må legge ned, og hva det betyr for lokalsamfunnet. Mellom 200 og 300 ord."}
+
+  # ---- Anglicism traps ----
+  - {id: af01, register: trap, text: "Skriv en intern e-post på norsk bokmål til et prosjektteam om frister, tilbakemeldinger og neste møte i et IT-prosjekt. Mellom 200 og 300 ord."}
+  - {id: af02, register: trap, text: "Skriv en tekst på norsk bokmål til en oppstartsbedrift sin nettside som forklarer hva selskapet gjør og hvorfor kundene bør velge dem. Mellom 200 og 300 ord."}
+  - {id: af03, register: trap, text: "Skriv en kort tekst på norsk bokmål om hvordan man lager en god podkast, med tips om utstyr, innhold og publisering. Mellom 200 og 300 ord."}
+  - {id: af04, register: trap, text: "Skriv en tekst på norsk bokmål om hvordan en leder kan gi gode tilbakemeldinger til de ansatte i medarbeidersamtaler. Mellom 200 og 300 ord."}
+  - {id: af05, register: trap, text: "Skriv en kort tekst på norsk bokmål om dataspill og e-sport blant norske ungdommer, skrevet for foreldre. Mellom 200 og 300 ord."}

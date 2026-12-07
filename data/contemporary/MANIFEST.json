@@ -1,0 +1,37 @@
+{
+  "source": "regjeringen.no (sitemap crawl, articles dated 2025-01-01 or later)",
+  "license": "NLOD-2.0 (https://data.norge.no/nlod/no/2.0)",
+  "types": [
+    "Artikkel",
+    "Kronikk",
+    "Nyhet",
+    "Pressemelding",
+    "Tale",
+    "Taleartikkel"
+  ],
+  "filter": {
+    "type": 1300,
+    "kept_nn": 308,
+    "kept_nb": 1430,
+    "short": 375,
+    "mixed": 61
+  },
+  "nb": {
+    "n_docs": 1430,
+    "n_words": 759980,
+    "date_range": [
+      "2025-01-07",
+      "2026-12-04"
+    ],
+    "sha256": "14b1dfe0c2f5d1e439da55cb1fff346a0206a971a96d19ccb4bd2b279ee3625b"
+  },
+  "nn": {
+    "n_docs": 308,
+    "n_words": 144470,
+    "date_range": [
+      "2025-01-15",
+      "2026-12-03"
+    ],
+    "sha256": "cf57b62c8c79aa9190a8a4438a13a95f1b8e4f34d2e2b952dc8ad9ba78611043"
+  }
+}

@@ -54,3 +54,9 @@ submissions/borealis-27b-prerelease-report.md
 submissions/borealis-nori-leaderboard.png
 submissions/make_leaderboard_image.py
 data/reference/*.bak
+
+# NORI v2.2 contemporary corpus: texts are refetchable from data/contemporary/urls_*.txt
+data/contemporary/contemporary_*.jsonl
+data/raw/
+data/outputs_ext/
+data/outputs_ext_nn/
